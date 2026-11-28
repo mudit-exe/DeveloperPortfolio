@@ -73,3 +73,6 @@ Multiply each binary digit by its corresponding power of 2.
 Total = 32 + 16 + 0 + 4 + 0 + 1 = **53**
 
 **110101 (Binary) = 53 (Decimal)**
+### C. Why Computers Use Binary
+
+Computers use binary because their electronic circuits can reliably represent two states: 0 and 1.

@@ -26,4 +26,4 @@ ps -eo pid,comm,%cpu --sort=-%cpu | head -4
 
 echo ""
 echo "Report generated successfully."
-echo "========================================"P
+echo "========================================"
