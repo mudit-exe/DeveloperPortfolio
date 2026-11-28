@@ -19,9 +19,26 @@ This repository contains my Beginner Developer Ecosystem Portfolio, created as m
 
 ## Screenshots
 
+
+## Screenshots
+
+### Linux and Shell Scripting
 - [Backup Script Demonstration](Screenshots/backup_demo.png)
-- [GitHub Profile Screenshot](Screenshots/github_profile.png)
-- [LinkedIn Profile Screenshot](Screenshots/linkedin_profile.png)
+
+### GitHub Profile
+- [GitHub Profile - Part 1](Screenshots/github_profile_1.png)
+- [GitHub Profile - Part 2](Screenshots/github_profile_2.png)
+- [GitHub Profile - Part 3](Screenshots/github_profile_3.png)
+
+### LinkedIn Profile
+- [LinkedIn Profile - Part 1](Screenshots/linkedin_profile_1.png)
+- [LinkedIn Profile - Part 2](Screenshots/linkedin_profile_2.png)
+- [LinkedIn Profile - Part 3](Screenshots/linkedin_profile_3.png)
+
+### Portfolio Website
+- [Live Website Screenshot](Screenshots/portfolio_website.png)
+- [Visit Live Website](https://mudit-exe.github.io/DeveloperPortfolio/)
+
 
 ## Profiles
 
