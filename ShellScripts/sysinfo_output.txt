@@ -1,0 +1,25 @@
+========================================
+       SYSTEM INFORMATION REPORT
+========================================
+Name: Mudit Sharma
+Roll Number: 2601730455
+Date: Sat Nov 28 08:54:08 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU(s):                                  8
+Model name:                              Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz
+Core(s) per socket:                      4
+Socket(s):                               1
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 7.6Gi
+Used Memory: 512Mi
+
+---------- TOP 3 CPU PROCESSES ----------
+    PID COMMAND         %CPU
+      1 systemd          0.1
+     91 systemd-udevd    0.1
+    140 networkd-dispat  0.0
+
+Report generated successfully.
+========================================P
