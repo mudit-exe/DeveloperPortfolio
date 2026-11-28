@@ -7,15 +7,21 @@
 
 ## About This Project
 
-This repository contains my Beginner Developer Ecosystem Portfolio, created as my Semester 1 Capstone Project. It demonstrates my learning and practical work in Linux, Bash scripting, Git, GitHub, APIs, and web development.
+This repository contains my Beginner Developer Ecosystem Portfolio, created as my Semester 1 Capstone Project. It demonstrates my practical learning in Linux, Bash scripting, Git, GitHub, REST APIs, and web development.
 
 ## Project Sections
 
-1. **Linux/** – Linux commands and system documentation.
-2. **ShellScripts/** – Bash automation scripts.
-3. **API/** – REST API interaction and JSON responses.
-4. **Portfolio/** – Technical resume and learning roadmap.
-5. **Screenshots/** – Evidence of completed tasks.
+1. **Linux/** – Linux commands, system information, and documentation.
+2. **ShellScripts/** – Bash automation scripts for system information and folder backups.
+3. **API/** – GitHub profile API, JSONPlaceholder sample posts, and API documentation.
+4. **Portfolio/** – Technical resume and semester-wise learning roadmap.
+5. **Screenshots/** – Screenshots showing evidence of completed project tasks.
+
+## Screenshots
+
+- [Backup Script Demonstration](Screenshots/backup_demo.png)
+- [GitHub Profile Screenshot](Screenshots/github_profile.png)
+- [LinkedIn Profile Screenshot](Screenshots/linkedin_profile.png)
 
 ## Profiles
 
@@ -24,4 +30,4 @@ This repository contains my Beginner Developer Ecosystem Portfolio, created as m
 
 ## Project Status
 
-Currently under development.
+Semester 1 Capstone Project – Work in progress.
