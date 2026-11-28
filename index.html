@@ -1,0 +1,729 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mudit Sharma - B.Tech CSE AI & ML Student and Developer Portfolio">
+    <title>Mudit Sharma | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #080d19;
+            --surface: #111a2b;
+            --card: #121e32;
+            --text: #f1f5f9;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --purple: #818cf8;
+            --border: rgba(148, 163, 184, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1120px, 88%);
+            margin: auto;
+        }
+
+        /* NAVBAR */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(8, 13, 25, 0.85);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            min-height: 76px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            background: var(--purple);
+            filter: blur(180px);
+            opacity: 0.15;
+            right: 0;
+            top: 50px;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 760px;
+            position: relative;
+            animation: appear 1s ease;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 7px 15px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            background: rgba(56, 189, 248, 0.08);
+            color: var(--accent);
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            line-height: 1.12;
+            letter-spacing: -3px;
+            margin-bottom: 22px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, var(--accent), var(--purple));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: var(--muted);
+            font-size: 17px;
+            margin-bottom: 32px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 23px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            color: #07111f;
+            background: var(--accent);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(56, 189, 248, 0.2);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border);
+            color: var(--text);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* COMMON SECTION */
+
+        section {
+            padding: 95px 0;
+        }
+
+        .section-label {
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-size: clamp(30px, 4vw, 42px);
+            letter-spacing: -1.5px;
+            margin-bottom: 15px;
+        }
+
+        .section-description {
+            color: var(--muted);
+            max-width: 650px;
+            margin-bottom: 38px;
+        }
+
+        /* ABOUT */
+
+        .about-box {
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            gap: 30px;
+        }
+
+        .about-text, .info-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 30px;
+        }
+
+        .about-text p {
+            color: var(--muted);
+            margin-bottom: 15px;
+        }
+
+        .info-card h3 {
+            margin-bottom: 18px;
+            color: var(--accent);
+        }
+
+        .info-item {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .info-item strong {
+            color: var(--text);
+        }
+
+        /* SKILLS */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .skill-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 25px;
+            border-radius: 14px;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--accent);
+        }
+
+        .skill-card h3 {
+            font-size: 17px;
+            margin-bottom: 12px;
+            color: var(--accent);
+        }
+
+        .skill-card p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* PROJECTS */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .project-card {
+            background: linear-gradient(145deg, #152238, #0f1728);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            border-color: var(--purple);
+        }
+
+        .project-number {
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .project-card h3 {
+            font-size: 21px;
+            margin: 13px 0;
+        }
+
+        .project-card p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .project-link {
+            color: var(--accent);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* EDUCATION */
+
+        .education-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: 12px;
+            padding: 28px;
+        }
+
+        .education-card h3 {
+            margin-bottom: 8px;
+        }
+
+        .education-card p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* CONTACT */
+
+        .contact-box {
+            background: linear-gradient(120deg, #13243c, #171b38);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 55px 30px;
+            text-align: center;
+        }
+
+        .contact-box p {
+            color: var(--muted);
+            margin: 15px auto 25px;
+            max-width: 550px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        /* FOOTER */
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 25px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 800px) {
+            .about-box {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 550px) {
+            .navbar {
+                flex-direction: column;
+                padding: 15px 0;
+                gap: 12px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .hero {
+                min-height: 570px;
+            }
+
+            .hero h1 {
+                letter-spacing: -1.5px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 65px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">Mudit<span>.</span></a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+
+                    <div class="tag">B.Tech CSE (AI & ML) Student</div>
+
+                    <h1>
+                        Hi, I'm <span class="gradient-text">Mudit Sharma.</span>
+                        <br>
+                        Aspiring Developer.
+                    </h1>
+
+                    <p>
+                        I am a Computer Science student at K.R. Mangalam University,
+                        exploring programming, web development, Linux and Artificial
+                        Intelligence. I believe in learning by building real projects.
+                    </p>
+
+                    <div class="buttons">
+                        <a href="#projects" class="btn btn-primary">Explore My Work</a>
+                        <a href="#contact" class="btn btn-outline">Let's Connect</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+
+                <div class="section-label">Introduction</div>
+                <h2 class="section-title">About Me</h2>
+
+                <p class="section-description">
+                    A little introduction about my education, interests and learning journey.
+                </p>
+
+                <div class="about-box">
+
+                    <div class="about-text">
+                        <p>
+                            Hello! I'm Mudit Sharma, a first-year B.Tech student
+                            specializing in Computer Science and Engineering
+                            with Artificial Intelligence and Machine Learning.
+                        </p>
+
+                        <p>
+                            I am currently developing my programming skills through
+                            Python, web development, Linux and practical projects.
+                        </p>
+
+                        <p>
+                            My interests include software development, Data Science,
+                            Artificial Intelligence and building useful digital products.
+                        </p>
+
+                        <p>
+                            My goal is to strengthen my fundamentals and become
+                            a skilled developer through continuous learning and practice.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Quick Information</h3>
+
+                        <div class="info-item">
+                            <strong>Name:</strong> Mudit Sharma
+                        </div>
+
+                        <div class="info-item">
+                            <strong>University:</strong> K.R. Mangalam University
+                        </div>
+
+                        <div class="info-item">
+                            <strong>Degree:</strong> B.Tech CSE (AI & ML)
+                        </div>
+
+                        <div class="info-item">
+                            <strong>Batch:</strong> 2026–2030
+                        </div>
+
+                        <div class="info-item">
+                            <strong>Location:</strong> Delhi, India
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+
+                <div class="section-label">What I Work With</div>
+                <h2 class="section-title">Technical Skills</h2>
+
+                <p class="section-description">
+                    Technologies and tools I am learning and practising.
+                </p>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Programming</h3>
+                        <p>Python, JavaScript (Learning), OOP Fundamentals</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Web Development</h3>
+                        <p>HTML, CSS, Responsive Web Design</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Operating Systems</h3>
+                        <p>Linux, Ubuntu, Command Line</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Version Control</h3>
+                        <p>Git, GitHub, Repository Management</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>APIs & Data</h3>
+                        <p>REST APIs, JSON, cURL, jq, SQL Fundamentals</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Development Tools</h3>
+                        <p>VS Code, Git Bash, Ubuntu WSL</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+
+                <div class="section-label">My Work</div>
+                <h2 class="section-title">Featured Projects</h2>
+
+                <p class="section-description">
+                    Some practical projects I have developed while learning programming.
+                </p>
+
+                <div class="projects-grid">
+
+                    <div class="project-card">
+                        <div class="project-number">PROJECT 01</div>
+                        <h3>Developer Ecosystem Portfolio</h3>
+
+                        <p>
+                            A Semester 1 capstone project featuring Linux
+                            documentation, Bash automation, API integration,
+                            technical resume and learning roadmap.
+                        </p>
+
+                        <a class="project-link"
+                           href="https://github.com/mudit-exe/DeveloperPortfolio"
+                           target="_blank">
+                            View on GitHub ↗
+                        </a>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-number">PROJECT 02</div>
+                        <h3>Python Cafe Management System</h3>
+
+                        <p>
+                            A console-based cafe management application
+                            built with Python functions, order handling
+                            and file handling.
+                        </p>
+
+                        <a class="project-link"
+                           href="https://github.com/mudit-exe/PYTHON-CAPSTONE-"
+                           target="_blank">
+                            View on GitHub ↗
+                        </a>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-number">PROJECT 03</div>
+                        <h3>Personal Portfolio Website</h3>
+
+                        <p>
+                            A personal website built using HTML and CSS
+                            to present my introduction, skills, projects
+                            and contact information.
+                        </p>
+
+                        <a class="project-link"
+                           href="https://mudit-exe.github.io/"
+                           target="_blank">
+                            Visit Website ↗
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="container">
+
+                <div class="section-label">My Background</div>
+                <h2 class="section-title">Education</h2>
+
+                <div class="education-card">
+                    <h3>K.R. Mangalam University</h3>
+                    <p>Bachelor of Technology — Computer Science & Engineering (AI & ML)</p>
+                    <p>2026 – 2030 | First Year</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+
+                <div class="contact-box">
+                    <div class="section-label">Get In Touch</div>
+
+                    <h2 class="section-title">Let's Connect</h2>
+
+                    <p>
+                        I am always interested in learning, collaborating
+                        and connecting with people in technology.
+                    </p>
+
+                    <div class="contact-links">
+
+                        <a class="btn btn-primary"
+                           href="https://github.com/mudit-exe"
+                           target="_blank">
+                            GitHub
+                        </a>
+
+                        <a class="btn btn-outline"
+                           href="https://www.linkedin.com/in/mudit-sharma-641830290/"
+                           target="_blank">
+                            LinkedIn
+                        </a>
+
+                        <a class="btn btn-outline"
+                           href="mailto:muditbsr79@gmail.com">
+                            Email Me
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            © 2026 Mudit Sharma. Built with HTML & CSS.
+        </div>
+    </footer>
+
+</body>
+</html>
